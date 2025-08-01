@@ -1,0 +1,501 @@
+Gender,Married,Education,ApplicantIncome,LoanAmount,Credit_History,Loan_Status
+Male,Yes,Not Graduate,6039,90,0,N
+Male,No,Graduate,6472,289,1,Y
+Male,No,Graduate,6915,91,1,Y
+Male,No,Graduate,5787,134,1,Y
+Female,No,Not Graduate,6232,136,1,Y
+Male,Yes,Not Graduate,6160,120,1,Y
+Male,Yes,Not Graduate,8496,339,1,Y
+Female,No,Not Graduate,4907,338,1,Y
+Female,No,Not Graduate,7583,245,1,Y
+Female,No,Not Graduate,6062,198,0,Y
+Female,No,Graduate,6876,112,1,Y
+Male,Yes,Graduate,5830,199,0,Y
+Male,No,Not Graduate,2496,107,1,N
+Female,Yes,Graduate,6714,155,1,Y
+Female,No,Not Graduate,3167,344,1,N
+Female,Yes,Graduate,7416,270,0,Y
+Male,No,Graduate,7739,296,1,Y
+Male,Yes,Not Graduate,5533,140,0,N
+Female,Yes,Not Graduate,2762,188,1,Y
+Female,Yes,Graduate,2919,169,1,N
+Female,Yes,Not Graduate,2156,356,1,Y
+Male,Yes,Graduate,7003,214,1,Y
+Male,No,Not Graduate,2127,124,1,N
+Female,No,Not Graduate,4397,322,1,Y
+Male,No,Not Graduate,8100,161,0,Y
+Female,Yes,Not Graduate,4493,284,1,Y
+Male,No,Graduate,3260,374,0,N
+Male,Yes,Not Graduate,4282,190,0,Y
+Female,No,Graduate,5960,279,1,Y
+Female,Yes,Not Graduate,6497,280,1,Y
+Male,No,Graduate,5134,248,1,Y
+Female,No,Graduate,2101,201,1,N
+Male,No,Graduate,8532,260,1,Y
+Female,Yes,Graduate,6933,399,0,Y
+Female,Yes,Graduate,2250,332,1,Y
+Female,Yes,Not Graduate,7825,100,1,Y
+Male,No,Graduate,3238,325,1,Y
+Female,Yes,Not Graduate,7193,228,1,Y
+Male,Yes,Not Graduate,6309,362,0,Y
+Male,No,Not Graduate,7707,133,1,Y
+Female,No,Graduate,4808,310,0,Y
+Male,Yes,Graduate,4150,207,1,Y
+Male,No,Not Graduate,5388,164,1,Y
+Male,Yes,Graduate,2503,205,1,N
+Female,No,Not Graduate,6124,392,1,Y
+Female,Yes,Graduate,4120,385,1,N
+Male,Yes,Graduate,2820,258,0,Y
+Male,No,Not Graduate,4596,355,1,Y
+Female,No,Graduate,3469,276,1,Y
+Male,No,Not Graduate,3688,399,0,N
+Male,Yes,Not Graduate,8010,388,1,Y
+Male,Yes,Not Graduate,3009,151,1,N
+Female,No,Graduate,6634,235,1,Y
+Female,No,Not Graduate,7951,352,0,Y
+Female,Yes,Not Graduate,4505,322,1,Y
+Female,Yes,Not Graduate,3021,84,1,Y
+Female,Yes,Graduate,4829,185,1,Y
+Female,No,Not Graduate,3918,381,1,Y
+Female,No,Graduate,2494,214,1,N
+Male,Yes,Graduate,7142,365,1,N
+Female,No,Graduate,6461,319,0,Y
+Male,Yes,Graduate,2474,215,1,Y
+Male,Yes,Not Graduate,3695,383,0,N
+Female,Yes,Graduate,8006,272,0,Y
+Male,Yes,Not Graduate,3105,326,0,Y
+Female,No,Graduate,3635,309,1,Y
+Female,No,Not Graduate,6054,331,1,Y
+Female,No,Not Graduate,7956,234,1,Y
+Male,Yes,Graduate,5885,190,1,Y
+Female,No,Not Graduate,6675,349,1,Y
+Male,No,Not Graduate,3443,352,1,N
+Male,Yes,Not Graduate,8533,164,1,Y
+Female,Yes,Graduate,7412,210,1,Y
+Male,No,Not Graduate,8038,181,1,Y
+Female,Yes,Not Graduate,7550,94,1,Y
+Female,No,Not Graduate,6329,263,1,Y
+Female,No,Graduate,4229,296,1,Y
+Male,No,Graduate,2050,378,1,N
+Male,No,Not Graduate,5263,278,0,Y
+Female,No,Not Graduate,4058,171,0,N
+Male,No,Graduate,7385,279,1,Y
+Female,Yes,Not Graduate,7278,369,1,N
+Male,Yes,Graduate,3889,281,0,Y
+Female,No,Not Graduate,8018,265,1,Y
+Female,No,Not Graduate,7495,393,1,N
+Female,Yes,Not Graduate,2410,257,1,N
+Female,Yes,Not Graduate,7446,195,1,Y
+Male,No,Graduate,5536,382,1,Y
+Female,Yes,Not Graduate,3734,187,1,Y
+Male,No,Not Graduate,4857,200,1,Y
+Female,Yes,Not Graduate,2501,174,1,Y
+Male,Yes,Graduate,7637,238,1,Y
+Male,Yes,Graduate,6233,252,0,N
+Female,Yes,Not Graduate,7013,132,0,Y
+Female,No,Not Graduate,3385,207,1,N
+Female,No,Not Graduate,3023,140,0,Y
+Female,No,Graduate,6357,124,1,Y
+Male,Yes,Not Graduate,5708,95,1,Y
+Female,No,Not Graduate,6405,190,1,Y
+Female,Yes,Graduate,2715,285,1,N
+Male,Yes,Not Graduate,8947,208,0,N
+Female,Yes,Not Graduate,5886,358,1,Y
+Female,Yes,Not Graduate,7624,174,1,Y
+Female,Yes,Not Graduate,2130,154,1,Y
+Female,No,Not Graduate,8844,167,1,Y
+Male,Yes,Not Graduate,4448,108,1,Y
+Male,Yes,Graduate,2351,209,1,Y
+Female,Yes,Graduate,4433,325,1,Y
+Female,Yes,Not Graduate,2374,283,0,Y
+Female,No,Not Graduate,7746,235,1,Y
+Female,Yes,Graduate,6174,369,0,N
+Male,No,Graduate,6813,262,1,Y
+Male,No,Graduate,7492,165,1,Y
+Male,Yes,Not Graduate,7200,337,1,Y
+Female,No,Not Graduate,4468,154,0,Y
+Male,No,Graduate,8458,325,1,Y
+Male,Yes,Graduate,6939,379,0,N
+Female,No,Not Graduate,6149,378,1,Y
+Female,No,Not Graduate,6175,126,1,Y
+Male,Yes,Not Graduate,8155,220,1,Y
+Male,No,Graduate,8185,182,1,Y
+Female,No,Graduate,4260,146,1,Y
+Female,No,Not Graduate,2367,332,1,N
+Male,Yes,Graduate,8604,331,1,Y
+Female,Yes,Not Graduate,5095,279,1,Y
+Female,No,Not Graduate,7595,279,1,Y
+Male,Yes,Not Graduate,6382,309,0,N
+Male,Yes,Not Graduate,7869,314,1,Y
+Male,Yes,Not Graduate,3317,194,0,Y
+Female,Yes,Graduate,3757,317,1,Y
+Male,Yes,Graduate,2686,168,1,Y
+Female,No,Not Graduate,3316,325,0,N
+Female,Yes,Not Graduate,2348,295,0,N
+Female,Yes,Not Graduate,2407,93,1,Y
+Female,No,Graduate,6915,113,1,Y
+Female,No,Graduate,3658,238,1,Y
+Male,Yes,Graduate,6804,356,1,Y
+Male,No,Not Graduate,7550,159,1,Y
+Male,No,Not Graduate,7899,357,1,N
+Female,No,Not Graduate,8133,143,1,Y
+Female,Yes,Graduate,6686,281,1,Y
+Female,Yes,Not Graduate,5767,246,1,Y
+Male,Yes,Not Graduate,5312,88,1,Y
+Male,No,Not Graduate,6830,114,1,Y
+Female,Yes,Not Graduate,5357,162,1,Y
+Female,Yes,Not Graduate,7124,322,1,Y
+Female,No,Graduate,3872,80,1,Y
+Female,No,Not Graduate,7535,220,1,Y
+Female,Yes,Not Graduate,5832,295,1,Y
+Male,No,Graduate,5684,206,1,Y
+Male,Yes,Graduate,3182,266,1,N
+Male,No,Graduate,8910,160,1,Y
+Female,Yes,Graduate,3336,123,0,N
+Female,Yes,Not Graduate,8918,93,1,Y
+Female,Yes,Graduate,7132,180,1,Y
+Female,No,Not Graduate,4014,337,1,Y
+Female,No,Graduate,3072,266,1,N
+Female,No,Not Graduate,7472,374,1,N
+Male,Yes,Graduate,3913,187,1,Y
+Female,Yes,Not Graduate,7898,326,1,Y
+Male,No,Graduate,7424,90,0,N
+Male,Yes,Not Graduate,5025,197,1,Y
+Male,Yes,Not Graduate,4437,324,0,N
+Female,Yes,Graduate,8592,266,0,Y
+Male,Yes,Not Graduate,5837,330,0,N
+Male,Yes,Graduate,6313,129,1,Y
+Male,Yes,Graduate,5442,320,1,Y
+Male,Yes,Graduate,4453,396,1,Y
+Female,No,Graduate,5614,254,0,N
+Male,Yes,Not Graduate,2461,287,1,N
+Female,No,Not Graduate,3334,280,0,Y
+Male,Yes,Not Graduate,5455,335,1,Y
+Male,Yes,Graduate,6723,157,1,Y
+Female,Yes,Graduate,3394,139,1,Y
+Male,No,Graduate,8999,142,0,Y
+Female,No,Graduate,6719,102,1,Y
+Male,No,Graduate,7820,324,1,Y
+Male,Yes,Graduate,5732,353,1,Y
+Female,No,Graduate,6577,132,1,Y
+Female,Yes,Not Graduate,2396,359,0,Y
+Male,No,Not Graduate,5133,232,1,Y
+Female,Yes,Not Graduate,4012,222,1,Y
+Female,No,Graduate,7461,81,0,N
+Female,No,Graduate,5893,280,0,N
+Male,Yes,Not Graduate,5437,204,1,Y
+Female,Yes,Not Graduate,6476,316,0,N
+Male,No,Graduate,2687,183,0,Y
+Female,No,Graduate,6537,257,1,Y
+Male,No,Graduate,4830,223,1,Y
+Male,Yes,Not Graduate,4201,124,0,N
+Male,No,Graduate,6251,355,0,Y
+Male,Yes,Graduate,8765,340,1,Y
+Male,No,Not Graduate,3450,358,1,Y
+Male,No,Graduate,8737,141,1,Y
+Male,Yes,Not Graduate,6701,280,1,Y
+Male,No,Graduate,3266,129,1,N
+Male,No,Graduate,8636,278,0,N
+Male,Yes,Graduate,8062,129,1,Y
+Female,Yes,Not Graduate,6702,351,1,Y
+Female,Yes,Graduate,6350,314,1,Y
+Female,No,Graduate,6902,123,0,Y
+Female,Yes,Graduate,4575,287,0,N
+Female,No,Graduate,5557,188,1,Y
+Female,Yes,Not Graduate,2918,352,1,Y
+Male,Yes,Graduate,2218,191,1,Y
+Female,No,Not Graduate,3054,337,1,N
+Male,No,Graduate,3804,249,0,Y
+Male,Yes,Graduate,6629,369,1,N
+Male,Yes,Not Graduate,2905,157,0,N
+Female,Yes,Not Graduate,4148,367,1,N
+Male,No,Not Graduate,6478,237,1,Y
+Male,Yes,Graduate,4482,164,1,Y
+Male,Yes,Not Graduate,8615,360,0,N
+Female,Yes,Graduate,3969,206,0,Y
+Male,No,Graduate,3374,122,0,N
+Female,No,Not Graduate,2995,359,1,N
+Female,Yes,Graduate,7913,201,1,Y
+Female,No,Graduate,7245,247,1,Y
+Female,Yes,Graduate,7109,278,0,Y
+Female,Yes,Not Graduate,6817,265,0,N
+Female,No,Not Graduate,2763,302,1,N
+Male,No,Graduate,2639,188,0,N
+Female,Yes,Not Graduate,5159,399,1,N
+Female,No,Graduate,6417,287,1,Y
+Female,No,Graduate,3761,374,1,Y
+Female,No,Not Graduate,7944,185,0,Y
+Female,No,Not Graduate,3711,183,1,Y
+Female,No,Not Graduate,5380,208,1,Y
+Female,No,Graduate,3399,195,1,N
+Male,No,Graduate,4840,313,1,Y
+Male,Yes,Graduate,4725,204,1,Y
+Male,No,Graduate,4074,278,1,Y
+Male,No,Not Graduate,7002,274,1,Y
+Male,Yes,Not Graduate,8627,399,0,Y
+Female,Yes,Not Graduate,8810,127,1,Y
+Female,Yes,Not Graduate,7970,172,1,Y
+Female,Yes,Graduate,6468,107,1,Y
+Female,Yes,Not Graduate,8536,207,1,Y
+Male,No,Graduate,2299,346,0,N
+Female,Yes,Graduate,7287,97,1,Y
+Male,Yes,Graduate,5862,210,1,Y
+Male,Yes,Graduate,3153,220,1,N
+Male,Yes,Not Graduate,6129,197,0,N
+Male,No,Not Graduate,3316,262,0,Y
+Male,No,Graduate,8787,331,1,Y
+Female,Yes,Not Graduate,4662,121,1,Y
+Male,No,Graduate,6211,178,0,N
+Male,Yes,Not Graduate,5005,111,0,N
+Female,Yes,Not Graduate,5767,263,1,Y
+Female,Yes,Not Graduate,6783,303,1,Y
+Male,No,Graduate,8527,157,1,Y
+Female,Yes,Not Graduate,4580,201,1,Y
+Female,Yes,Not Graduate,6188,235,0,Y
+Female,Yes,Not Graduate,7778,350,1,N
+Female,No,Not Graduate,2634,235,1,N
+Female,Yes,Graduate,6268,272,1,Y
+Female,Yes,Not Graduate,6832,354,1,N
+Male,No,Graduate,5259,247,0,Y
+Female,Yes,Graduate,7921,327,1,Y
+Male,No,Graduate,2357,181,1,N
+Female,No,Graduate,6222,97,1,Y
+Female,Yes,Graduate,4221,277,1,Y
+Male,No,Graduate,6837,84,1,Y
+Female,No,Not Graduate,5863,325,1,Y
+Male,No,Graduate,4340,208,1,Y
+Female,No,Not Graduate,7903,304,1,Y
+Female,Yes,Graduate,8580,150,1,Y
+Female,Yes,Not Graduate,5424,196,1,Y
+Male,No,Graduate,2953,96,0,N
+Male,Yes,Not Graduate,2470,197,1,Y
+Male,Yes,Not Graduate,7422,297,1,Y
+Male,Yes,Graduate,3004,384,1,Y
+Male,Yes,Not Graduate,2742,397,1,N
+Male,Yes,Graduate,8750,95,1,Y
+Male,No,Not Graduate,5888,352,0,Y
+Male,No,Not Graduate,2262,151,1,Y
+Female,No,Graduate,4263,236,1,Y
+Female,No,Graduate,3675,305,1,Y
+Male,Yes,Not Graduate,5871,336,1,Y
+Female,No,Graduate,2886,397,1,N
+Male,Yes,Graduate,5971,321,1,Y
+Female,No,Graduate,2082,363,1,N
+Female,Yes,Graduate,4109,212,1,Y
+Female,No,Graduate,5097,158,0,Y
+Female,Yes,Graduate,5230,321,1,Y
+Female,Yes,Not Graduate,7079,286,0,N
+Male,No,Not Graduate,6349,311,1,Y
+Male,No,Graduate,2058,97,0,N
+Female,No,Not Graduate,5427,202,1,Y
+Male,No,Not Graduate,5404,180,1,Y
+Female,No,Graduate,5094,149,0,N
+Female,No,Graduate,5221,81,1,Y
+Male,No,Not Graduate,6654,309,0,N
+Female,Yes,Not Graduate,4852,221,1,Y
+Female,No,Graduate,5941,204,1,Y
+Female,No,Not Graduate,3529,245,0,Y
+Female,Yes,Graduate,6830,146,0,Y
+Female,Yes,Graduate,2231,119,1,Y
+Female,Yes,Graduate,8907,113,1,Y
+Female,No,Not Graduate,3314,105,1,Y
+Female,No,Not Graduate,7444,153,1,Y
+Male,Yes,Graduate,8811,309,1,Y
+Male,Yes,Not Graduate,4227,148,1,Y
+Male,Yes,Graduate,6947,112,0,Y
+Male,No,Graduate,7305,92,0,Y
+Male,No,Graduate,5656,213,0,N
+Male,Yes,Not Graduate,6777,207,1,Y
+Female,Yes,Graduate,6201,396,0,Y
+Male,No,Not Graduate,6609,264,0,N
+Female,Yes,Not Graduate,7730,292,1,Y
+Male,No,Graduate,7467,327,1,Y
+Male,No,Not Graduate,8285,386,1,N
+Male,Yes,Not Graduate,4211,400,0,N
+Female,Yes,Graduate,3938,329,1,Y
+Male,Yes,Graduate,6314,204,1,Y
+Female,No,Not Graduate,3630,242,0,Y
+Female,Yes,Not Graduate,5098,217,0,Y
+Female,No,Graduate,4293,176,1,Y
+Female,Yes,Not Graduate,2436,215,1,N
+Male,Yes,Graduate,5492,169,1,Y
+Female,No,Not Graduate,7855,373,1,N
+Female,Yes,Graduate,5275,121,1,Y
+Male,No,Not Graduate,2747,89,1,N
+Female,No,Graduate,8099,295,0,Y
+Male,No,Not Graduate,6808,232,0,N
+Male,Yes,Not Graduate,6707,218,1,Y
+Male,No,Not Graduate,3723,174,0,N
+Female,Yes,Graduate,5607,137,0,Y
+Male,Yes,Not Graduate,2821,254,1,N
+Female,No,Graduate,8579,232,0,Y
+Male,Yes,Not Graduate,6965,84,1,Y
+Male,No,Not Graduate,5527,155,1,Y
+Female,No,Graduate,6613,197,0,N
+Male,Yes,Graduate,7226,166,1,Y
+Female,No,Graduate,6135,239,1,Y
+Female,No,Graduate,6217,242,1,Y
+Male,Yes,Not Graduate,7323,163,0,Y
+Male,Yes,Not Graduate,5026,130,0,Y
+Male,No,Graduate,8888,99,0,N
+Female,Yes,Graduate,5148,116,1,Y
+Male,No,Not Graduate,2084,259,0,Y
+Male,No,Graduate,8732,371,1,Y
+Male,No,Graduate,6557,284,1,Y
+Female,No,Not Graduate,2287,105,1,Y
+Male,Yes,Graduate,2164,395,1,N
+Male,No,Graduate,2121,378,1,Y
+Male,No,Graduate,6599,267,1,Y
+Male,No,Graduate,8402,120,0,N
+Female,No,Not Graduate,8994,377,0,N
+Female,No,Not Graduate,8636,311,0,N
+Female,No,Graduate,5365,357,0,N
+Female,No,Not Graduate,3794,209,0,Y
+Female,Yes,Graduate,2054,120,1,N
+Female,Yes,Not Graduate,8552,150,0,N
+Male,No,Not Graduate,5009,88,1,Y
+Female,Yes,Graduate,3117,137,1,Y
+Female,Yes,Not Graduate,7635,372,1,N
+Male,No,Graduate,2933,246,1,N
+Male,Yes,Not Graduate,3925,360,1,N
+Female,Yes,Not Graduate,6027,229,1,Y
+Female,No,Not Graduate,2738,399,1,Y
+Male,No,Not Graduate,6350,110,0,Y
+Male,Yes,Graduate,5248,102,1,Y
+Male,Yes,Graduate,2587,129,1,Y
+Female,Yes,Not Graduate,7633,260,1,Y
+Male,No,Not Graduate,3487,197,1,N
+Male,No,Not Graduate,8843,355,0,N
+Female,No,Not Graduate,2010,262,1,Y
+Male,Yes,Not Graduate,2667,369,1,Y
+Female,No,Not Graduate,4576,354,0,Y
+Male,No,Not Graduate,8050,196,1,Y
+Female,No,Graduate,4570,328,1,Y
+Male,Yes,Graduate,5154,204,0,Y
+Female,No,Not Graduate,5679,112,1,Y
+Female,Yes,Graduate,2806,150,1,Y
+Female,Yes,Not Graduate,4484,302,0,N
+Male,Yes,Graduate,7493,178,1,Y
+Female,No,Graduate,5143,193,1,Y
+Female,No,Not Graduate,3032,155,0,N
+Male,Yes,Not Graduate,4145,83,0,N
+Female,Yes,Not Graduate,6322,377,0,Y
+Male,Yes,Not Graduate,6213,215,1,Y
+Female,Yes,Graduate,8353,316,1,Y
+Male,No,Not Graduate,7949,90,1,Y
+Male,Yes,Graduate,8019,279,1,Y
+Female,Yes,Graduate,3448,277,0,Y
+Female,No,Not Graduate,4610,174,0,Y
+Male,Yes,Graduate,4061,131,1,Y
+Male,Yes,Not Graduate,2044,257,0,Y
+Male,No,Graduate,4068,97,0,N
+Female,No,Not Graduate,2654,226,1,Y
+Female,No,Not Graduate,2972,249,0,N
+Male,No,Graduate,6765,170,1,Y
+Male,Yes,Graduate,7781,184,1,Y
+Male,Yes,Not Graduate,3093,215,0,Y
+Female,Yes,Graduate,4117,399,1,Y
+Male,Yes,Graduate,2345,183,1,Y
+Male,No,Not Graduate,3733,245,0,Y
+Female,Yes,Graduate,5780,353,0,N
+Male,Yes,Not Graduate,2577,157,1,N
+Female,Yes,Graduate,6515,368,1,Y
+Female,Yes,Not Graduate,6873,228,1,Y
+Female,Yes,Graduate,7411,207,1,Y
+Female,No,Graduate,8479,397,1,N
+Male,Yes,Not Graduate,5165,190,1,Y
+Male,Yes,Graduate,6427,394,1,N
+Male,Yes,Graduate,7035,301,1,Y
+Female,No,Not Graduate,7220,181,0,N
+Male,Yes,Graduate,8445,287,0,Y
+Male,Yes,Graduate,8195,365,1,Y
+Male,No,Not Graduate,7248,90,1,Y
+Male,Yes,Not Graduate,7385,273,0,N
+Male,Yes,Graduate,6375,297,1,Y
+Female,Yes,Graduate,5383,368,1,N
+Male,No,Not Graduate,5503,81,0,N
+Male,Yes,Not Graduate,4725,191,1,Y
+Female,Yes,Not Graduate,5350,263,1,Y
+Female,Yes,Graduate,3321,360,1,Y
+Male,No,Graduate,2420,224,1,Y
+Female,No,Not Graduate,5675,265,1,Y
+Male,No,Graduate,4184,198,1,Y
+Female,No,Graduate,5431,377,0,Y
+Female,Yes,Graduate,5850,167,1,Y
+Female,Yes,Graduate,5451,340,1,Y
+Female,Yes,Graduate,4799,259,0,Y
+Male,Yes,Not Graduate,4172,183,1,Y
+Female,Yes,Graduate,6334,193,1,Y
+Female,No,Graduate,4846,159,1,Y
+Female,No,Not Graduate,8166,230,1,Y
+Male,No,Graduate,4252,142,1,Y
+Female,No,Not Graduate,8741,224,0,Y
+Male,Yes,Graduate,3279,388,1,Y
+Male,Yes,Graduate,2658,83,1,Y
+Female,Yes,Not Graduate,4055,181,1,Y
+Male,Yes,Graduate,3298,108,1,N
+Male,Yes,Graduate,8695,230,0,N
+Male,Yes,Not Graduate,7117,197,1,Y
+Female,No,Graduate,8535,210,1,Y
+Female,Yes,Graduate,3588,236,1,Y
+Female,Yes,Not Graduate,2952,252,0,N
+Male,No,Graduate,8244,342,0,N
+Male,Yes,Graduate,2802,141,1,N
+Female,No,Graduate,3395,363,1,N
+Male,No,Not Graduate,5135,399,1,Y
+Male,Yes,Graduate,8290,226,1,Y
+Female,Yes,Not Graduate,2920,353,0,Y
+Female,Yes,Graduate,3540,187,1,Y
+Male,Yes,Not Graduate,2070,228,1,Y
+Female,Yes,Graduate,2115,355,1,N
+Male,No,Not Graduate,5243,158,1,Y
+Male,No,Graduate,6338,349,1,Y
+Female,Yes,Not Graduate,6865,147,0,Y
+Female,No,Graduate,7192,256,1,Y
+Male,No,Not Graduate,4394,368,1,N
+Female,No,Graduate,5023,234,1,Y
+Female,No,Not Graduate,3268,191,1,N
+Female,No,Graduate,2713,240,1,N
+Male,Yes,Graduate,5686,195,1,Y
+Female,Yes,Not Graduate,7845,180,1,Y
+Male,Yes,Not Graduate,5759,236,0,N
+Female,Yes,Graduate,2541,375,1,Y
+Female,No,Graduate,5736,311,1,Y
+Female,Yes,Not Graduate,7709,204,1,Y
+Female,No,Not Graduate,6501,88,0,Y
+Female,No,Graduate,4523,252,1,Y
+Male,Yes,Graduate,8648,312,1,Y
+Female,Yes,Graduate,3867,319,1,Y
+Male,Yes,Not Graduate,8375,188,1,Y
+Female,Yes,Not Graduate,2059,236,0,Y
+Male,No,Graduate,7324,378,1,Y
+Female,Yes,Graduate,2126,357,1,Y
+Male,No,Graduate,3540,297,1,Y
+Female,Yes,Not Graduate,2469,86,1,Y
+Male,No,Graduate,3278,216,1,Y
+Male,Yes,Not Graduate,3618,238,0,Y
+Male,No,Graduate,7838,277,1,Y
+Male,No,Not Graduate,2694,212,1,N
+Female,No,Graduate,5363,267,1,Y
+Female,No,Not Graduate,6806,346,1,Y
+Female,Yes,Not Graduate,2756,312,1,Y
+Female,No,Not Graduate,5858,294,0,N
+Female,Yes,Not Graduate,3343,287,1,N
+Male,No,Not Graduate,8691,397,1,Y
+Male,Yes,Not Graduate,4373,188,1,Y
+Female,No,Not Graduate,4222,190,1,Y
+Male,No,Not Graduate,7203,254,1,Y
+Male,No,Graduate,5663,348,1,Y
+Female,No,Graduate,5245,281,0,Y
+Female,No,Graduate,5061,123,1,Y
+Female,No,Graduate,2994,216,0,Y
+Male,No,Graduate,8642,249,1,Y
+Male,No,Graduate,8236,394,1,Y
+Male,Yes,Graduate,8196,257,1,Y
+Male,Yes,Graduate,7243,171,1,Y
+Male,Yes,Graduate,5435,182,0,Y
+Male,No,Not Graduate,8540,321,1,Y
+Male,Yes,Not Graduate,7912,126,0,Y
+Male,Yes,Graduate,7553,376,1,N
+Female,No,Graduate,6602,211,1,Y
+Male,Yes,Graduate,8823,362,1,Y
